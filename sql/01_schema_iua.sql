@@ -1,0 +1,25 @@
+DROP TABLE IF EXISTS students_raw;
+CREATE TABLE students_raw (
+    student_id TEXT PRIMARY KEY,
+    nom TEXT,
+    prenom TEXT,
+    filiere TEXT,
+    niveau TEXT,
+    age INTEGER,
+    taux_presence_pct REAL,
+    moyenne_generale_20 REAL,
+    retard_paiement_jours INTEGER,
+    connexions_lms_30j INTEGER,
+    devoirs_non_rendus_30j INTEGER,
+    incidents_disciplinaires INTEGER,
+    demandes_soutien_30j INTEGER,
+    redoublement INTEGER,
+    variation_notes_points REAL,
+    visites_bibliotheque_30j INTEGER,
+    bourse_en_retard INTEGER,
+    risque_abandon INTEGER,
+    score_risque REAL,
+    score_risque_pct REAL,
+    niveau_alerte TEXT,
+    variables_explicatives TEXT
+);

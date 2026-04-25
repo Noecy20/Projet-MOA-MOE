@@ -1,0 +1,9 @@
+﻿id_test,intitule,critere_reussite,statut_attendu
+TU-01,Import CSV complet,Le CSV de démonstration s’importe sans erreur,OK
+TU-02,Colonnes obligatoires,Les colonnes clés sont présentes,OK
+TU-03,Scoring top risque,Les scores sont calculés pour 100% des lignes,OK
+TU-04,Alerte élevée,Les profils >= 65% ressortent en priorité,OK
+TU-05,Vue filière,Le graphique par filière s’affiche,OK
+TU-06,Explications simples,Chaque étudiant a au moins 1 facteur explicatif,OK
+TU-07,Export résultats,Le CSV scoré se télécharge,OK
+TU-08,Cohérence qualité,Le contrôle de complétude remonte le pourcentage,OK

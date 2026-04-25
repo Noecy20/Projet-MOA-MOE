@@ -1,0 +1,7 @@
+﻿parametre,valeur,frequence_controle,proprietaire
+Seuil présence critique,taux_presence_pct < 75,Hebdomadaire,Responsable scolarité
+Seuil moyenne critique,moyenne_generale_20 < 10,Mensuelle,Direction académique
+Seuil paiement critique,retard_paiement_jours > 30,Quotidienne,Finance
+Seuil alerte modèle élevée,score_risque >= 0.65,Hebdomadaire,MOA data
+Qualité minimale du fichier,98% de complétude sur variables obligatoires,Avant scoring,Data steward
+Confiance modèle cible,AUC >= 0.75 et rappel >= 0.70,A chaque version,MOA/MOE

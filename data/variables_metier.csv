@@ -1,0 +1,13 @@
+﻿variable,libelle,source,type,obligatoire,frequence_maj,regle_metier
+student_id,Identifiant unique étudiant,SI scolarité,Texte,Oui,Quotidienne,Clé technique
+filiere,Filière académique,SI scolarité,Catégorie,Oui,Hebdomadaire,Dimension de pilotage
+niveau,Niveau d’étude,SI scolarité,Catégorie,Oui,Hebdomadaire,L2 à M2
+taux_presence_pct,Taux de présence,Feuilles de présence,Numérique,Oui,Hebdomadaire,Seuil d’alerte < 75%
+moyenne_generale_20,Moyenne générale /20,Notes,Numérique,Oui,Mensuelle,Seuil d’alerte < 10
+retard_paiement_jours,Retard administratif/paiement,Finance,Numérique,Oui,Quotidienne,Seuil d’alerte > 30 jours
+connexions_lms_30j,Connexions LMS sur 30 jours,LMS,Numérique,Oui,Hebdomadaire,Faible activité < 6
+devoirs_non_rendus_30j,Devoirs non rendus sur 30 jours,LMS/enseignants,Numérique,Oui,Hebdomadaire,Alerte si >= 2
+redoublement,Historique de redoublement,SI scolarité,Booléen,Oui,Mensuelle,Facteur aggravant
+variation_notes_points,Variation récente des notes,Notes,Numérique,Oui,Mensuelle,Alerte si baisse < -2
+score_risque_pct,Score de probabilité de risque,Modèle ML,Numérique,Oui,Hebdomadaire,Sortie du modèle
+niveau_alerte,Classe d’alerte,Modèle ML,Catégorie,Oui,Hebdomadaire,Faible/Moyen/Élevé

@@ -1,0 +1,241 @@
+﻿student_id,nom,prenom,filiere,niveau,age,taux_presence_pct,moyenne_generale_20,retard_paiement_jours,connexions_lms_30j,devoirs_non_rendus_30j,incidents_disciplinaires,demandes_soutien_30j,redoublement,variation_notes_points,visites_bibliotheque_30j,bourse_en_retard,risque_abandon,score_risque,score_risque_pct,niveau_alerte,variables_explicatives
+IUA0025,Traore,Cedric,Informatique,M2,24,71.9,10.16,23,2,4,0,2,1,-3.5,4,0,1,0.9949155129185213,99.5,Élevé,Absentéisme élevé | Devoirs non rendus | Activité LMS faible
+IUA0008,Yao,Aminata,Droit,L3,24,61.0,10.5,10,7,2,0,0,1,-4.62,4,0,0,0.9934893871649799,99.3,Élevé,Absentéisme élevé | Devoirs non rendus | Historique de redoublement
+IUA0175,Bamba,Thierry,IDD,L2,23,67.8,12.34,83,14,4,0,0,0,-1.09,6,0,1,0.9924221217128139,99.2,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0150,Diallo,Yasmine,Droit,L3,21,69.1,9.33,54,11,1,2,3,0,-1.86,3,0,1,0.9911513119940984,99.1,Élevé,Absentéisme élevé | Moyenne générale faible | Retard administratif/paiement
+IUA0121,Toure,Yann,Marketing,L3,23,75.3,13.11,8,16,3,1,0,1,1.05,3,0,1,0.9901887717047121,99.0,Élevé,Devoirs non rendus | Historique de redoublement | Incidents disciplinaires
+IUA0100,Soro,Thierry,Finance-Comptabilité,L3,27,84.7,13.21,65,8,3,1,0,0,1.64,1,0,1,0.9789452685692644,97.9,Élevé,Devoirs non rendus | Retard administratif/paiement | Incidents disciplinaires
+IUA0131,Bamba,Fatou,Informatique,L2,19,69.7,6.11,43,22,1,0,1,1,1.32,2,0,1,0.9768170236610143,97.7,Élevé,Absentéisme élevé | Moyenne générale faible | Retard administratif/paiement
+IUA0113,Sangare,Kevin,Finance-Comptabilité,L3,22,77.3,9.85,31,7,1,0,0,1,-1.52,4,1,1,0.9735366221630618,97.4,Élevé,Moyenne générale faible | Retard administratif/paiement | Historique de redoublement
+IUA0112,Nguessan,Mariame,IDD,L3,23,79.8,12.98,57,13,1,2,1,0,-2.22,2,0,1,0.9717307574408307,97.2,Élevé,Retard administratif/paiement | Baisse récente des notes | Incidents disciplinaires
+IUA0127,Diallo,Cedric,IDD,L3,23,90.9,10.56,3,3,2,0,0,1,-4.49,5,0,1,0.9717290333888812,97.2,Élevé,Devoirs non rendus | Activité LMS faible | Historique de redoublement
+IUA0090,Ndiaye,Nadège,Droit,L3,27,85.3,8.41,11,19,2,0,0,1,-0.09,7,0,1,0.9709060624341428,97.1,Élevé,Moyenne générale faible | Devoirs non rendus | Historique de redoublement
+IUA0191,Bamba,Herve,Droit,L3,23,64.4,13.73,31,7,0,2,3,1,-0.8,3,0,1,0.9707148380050562,97.1,Élevé,Absentéisme élevé | Retard administratif/paiement | Historique de redoublement
+IUA0107,Ahoua,Mariame,Informatique,M2,22,67.4,8.43,15,18,4,0,1,0,-3.4,3,0,1,0.9700553470425547,97.0,Élevé,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0081,Ahoua,Kevin,IDD,M1,28,83.4,10.55,39,17,3,1,1,0,-3.1,1,0,1,0.9695531897188295,97.0,Élevé,Devoirs non rendus | Retard administratif/paiement | Baisse récente des notes
+IUA0026,Koffi,Clarisse,Informatique,M1,23,81.9,9.79,29,23,2,1,1,1,0.09,5,0,1,0.9665613416159109,96.7,Élevé,Moyenne générale faible | Devoirs non rendus | Historique de redoublement
+IUA0036,Koffi,Yasmine,Finance-Comptabilité,L3,26,67.5,11.79,70,18,2,0,0,0,-4.61,7,1,1,0.9657620467635314,96.6,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0109,Kouame,Patrick,IDD,L3,28,72.5,9.93,28,7,3,0,0,0,0.26,6,0,1,0.9642938695340078,96.4,Élevé,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0023,Soro,Carine,IDD,L3,27,73.1,12.61,18,19,1,1,0,1,-1.0,3,1,1,0.9608389321454613,96.1,Élevé,Absentéisme élevé | Historique de redoublement | Bourse non régularisée
+IUA0209,Kone,Aminata,IDD,M1,25,83.2,5.18,10,17,1,0,1,1,-1.54,3,0,1,0.9603881477237222,96.0,Élevé,Moyenne générale faible | Historique de redoublement
+IUA0087,Traore,Carine,MIAGE,L2,22,61.6,11.53,74,10,2,1,0,0,3.21,0,0,1,0.9598782601026009,96.0,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0051,Bedi,Ruth,MIAGE,M1,19,85.3,7.97,56,1,0,1,0,1,3.33,7,0,1,0.9558323209458109,95.6,Élevé,Moyenne générale faible | Activité LMS faible | Retard administratif/paiement
+IUA0125,Yapi,Carine,Marketing,M2,24,98.3,8.3,22,7,1,0,0,1,-3.3,4,0,1,0.9483789953464052,94.8,Élevé,Moyenne générale faible | Historique de redoublement | Baisse récente des notes
+IUA0198,Ouattara,Patrick,Marketing,L2,22,66.0,10.15,44,12,2,0,0,0,-2.26,3,0,0,0.9475905493013169,94.8,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0024,Nguessan,Aminata,IDD,M1,25,56.5,12.27,44,7,3,0,0,0,1.75,4,0,1,0.9439718641327067,94.4,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0187,Yapi,Mariame,Droit,L2,22,91.0,7.73,31,19,1,1,1,1,3.19,10,1,1,0.9439050171450342,94.4,Élevé,Moyenne générale faible | Retard administratif/paiement | Historique de redoublement
+IUA0028,Sangare,Cedric,MIAGE,L3,21,79.8,12.86,59,18,1,1,3,1,-1.67,4,0,1,0.9375291895424733,93.8,Élevé,Retard administratif/paiement | Historique de redoublement | Incidents disciplinaires
+IUA0106,Bamba,Yasmine,Informatique,M2,31,79.5,11.64,58,25,3,1,0,0,2.05,3,0,1,0.9294913798019797,92.9,Élevé,Devoirs non rendus | Retard administratif/paiement | Incidents disciplinaires
+IUA0162,Diallo,Thierry,Informatique,M1,22,62.4,8.15,41,15,2,0,0,0,-1.97,9,0,1,0.9293626660835669,92.9,Élevé,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0235,Yao,Moussa,Droit,M2,29,74.6,8.49,29,7,0,0,1,1,-4.46,7,0,1,0.9292385011121234,92.9,Élevé,Absentéisme élevé | Moyenne générale faible | Historique de redoublement
+IUA0092,Ndiaye,Esther,Marketing,M2,25,85.2,11.55,12,4,1,1,1,1,-1.18,4,0,1,0.9266969152114247,92.7,Élevé,Activité LMS faible | Historique de redoublement | Incidents disciplinaires
+IUA0135,Kone,Aminata,Informatique,M2,19,87.0,7.45,23,25,1,2,1,0,-2.42,3,0,1,0.9208225223630411,92.1,Élevé,Moyenne générale faible | Baisse récente des notes | Incidents disciplinaires
+IUA0141,Nguessan,Awa,MIAGE,L3,26,75.7,10.98,0,17,2,0,0,1,-3.13,0,0,1,0.9152921023222134,91.5,Élevé,Devoirs non rendus | Historique de redoublement | Baisse récente des notes
+IUA0011,Soro,Patrick,Droit,L3,23,73.7,13.52,40,15,1,0,0,1,0.17,7,0,1,0.9142715647085894,91.4,Élevé,Absentéisme élevé | Retard administratif/paiement | Historique de redoublement
+IUA0220,Diallo,Ruth,Droit,L3,24,96.8,9.14,29,5,0,2,0,0,1.27,1,0,1,0.9127081364055577,91.3,Élevé,Moyenne générale faible | Activité LMS faible | Incidents disciplinaires
+IUA0213,Bedi,Mariame,Informatique,L2,24,86.3,7.87,55,15,1,0,1,1,3.19,8,0,1,0.9107796141524868,91.1,Élevé,Moyenne générale faible | Retard administratif/paiement | Historique de redoublement
+IUA0212,Soro,Yann,Marketing,L2,27,63.6,10.57,24,10,0,0,0,1,-3.73,5,0,1,0.9107794611289364,91.1,Élevé,Absentéisme élevé | Historique de redoublement | Baisse récente des notes
+IUA0128,Sangare,Fatou,Informatique,L3,21,51.5,9.05,11,25,0,0,0,1,-1.48,8,0,1,0.9076605564048953,90.8,Élevé,Absentéisme élevé | Moyenne générale faible | Historique de redoublement
+IUA0222,Aka,Cedric,Finance-Comptabilité,L3,30,70.6,7.04,0,16,1,1,2,0,-4.54,2,0,1,0.9041499230917657,90.4,Élevé,Absentéisme élevé | Moyenne générale faible | Baisse récente des notes
+IUA0122,Koffi,Yann,MIAGE,L3,21,79.1,5.96,11,5,0,0,0,1,1.31,6,0,1,0.8999895968592915,90.0,Élevé,Moyenne générale faible | Activité LMS faible | Historique de redoublement
+IUA0234,Traore,Ruth,Finance-Comptabilité,L3,20,57.8,6.24,0,7,1,1,2,0,3.9,9,0,1,0.8937986148691633,89.4,Élevé,Absentéisme élevé | Moyenne générale faible | Incidents disciplinaires
+IUA0042,Bamba,Patrick,Droit,M1,21,81.4,11.96,30,6,2,1,0,0,-1.28,7,0,1,0.8811938365123597,88.1,Élevé,Devoirs non rendus | Incidents disciplinaires
+IUA0134,Nguessan,Aminata,Droit,L2,19,63.7,12.24,56,25,2,0,0,0,-0.77,3,0,1,0.8749098429210344,87.5,Élevé,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0110,Kouame,Esther,Finance-Comptabilité,L2,23,96.8,10.17,17,12,1,1,2,1,-2.89,4,0,1,0.8692125083227765,86.9,Élevé,Historique de redoublement | Baisse récente des notes | Incidents disciplinaires
+IUA0181,Gnahore,Nadège,IDD,M2,25,62.9,8.41,13,11,2,0,0,0,-0.86,11,0,1,0.8629902765396487,86.3,Élevé,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0166,Bamba,Yasmine,Marketing,L2,22,58.0,7.68,19,21,1,0,0,0,-1.75,4,0,1,0.8596614223805333,86.0,Élevé,Absentéisme élevé | Moyenne générale faible
+IUA0001,Diallo,Nicolas,Finance-Comptabilité,L2,25,76.3,13.81,51,10,0,1,1,1,-0.92,3,0,1,0.8522635879573381,85.2,Élevé,Retard administratif/paiement | Historique de redoublement | Incidents disciplinaires
+IUA0014,Koffi,Aminata,Droit,M2,24,95.4,12.22,77,15,0,0,1,1,-2.29,4,1,1,0.8501150975909691,85.0,Élevé,Retard administratif/paiement | Historique de redoublement | Baisse récente des notes
+IUA0041,Yapi,Kevin,IDD,M2,22,51.5,11.21,12,20,2,0,0,0,-3.88,5,1,1,0.8466727549863564,84.7,Élevé,Absentéisme élevé | Devoirs non rendus | Baisse récente des notes
+IUA0059,Kouame,Mariam,Informatique,L3,27,69.8,10.22,0,17,3,0,0,0,0.29,0,0,1,0.8446308716966059,84.5,Élevé,Absentéisme élevé | Devoirs non rendus
+IUA0179,Kouassi,Carine,IDD,L2,26,92.9,12.21,25,18,1,1,0,1,-0.6,8,0,0,0.8436287781390615,84.4,Élevé,Historique de redoublement | Incidents disciplinaires
+IUA0205,Gnahore,Cedric,MIAGE,M1,24,42.1,11.45,0,24,4,0,0,0,1.31,2,0,1,0.8416267267525472,84.2,Élevé,Absentéisme élevé | Devoirs non rendus
+IUA0201,Yao,Mariame,Informatique,L3,26,80.6,13.38,104,2,1,0,1,0,3.39,3,0,1,0.8312337428321025,83.1,Élevé,Activité LMS faible | Retard administratif/paiement
+IUA0016,Diallo,Fatou,Informatique,L3,28,84.2,13.39,29,33,3,1,0,0,-1.47,5,0,1,0.8269513284422333,82.7,Élevé,Devoirs non rendus | Incidents disciplinaires
+IUA0074,Koffi,Fatou,Finance-Comptabilité,M1,24,79.4,16.2,0,10,3,0,0,1,-4.07,0,0,1,0.8179879062467097,81.8,Élevé,Devoirs non rendus | Historique de redoublement | Baisse récente des notes
+IUA0115,Aka,Thierry,IDD,M1,26,75.7,7.78,20,19,1,1,1,0,1.04,2,0,1,0.816869921063553,81.7,Élevé,Moyenne générale faible | Incidents disciplinaires
+IUA0217,Kone,Carine,Marketing,M1,23,73.7,12.52,13,12,1,0,1,1,-4.21,6,0,1,0.8165068474864057,81.7,Élevé,Absentéisme élevé | Historique de redoublement | Baisse récente des notes
+IUA0136,Yapi,Carine,Marketing,M2,24,81.0,14.01,41,12,0,1,1,1,0.43,4,0,0,0.8010336894240054,80.1,Élevé,Retard administratif/paiement | Historique de redoublement | Incidents disciplinaires
+IUA0067,Ndiaye,Aminata,Finance-Comptabilité,M1,28,77.2,11.89,59,3,0,1,0,0,-5.24,8,0,1,0.7999330147288535,80.0,Élevé,Activité LMS faible | Retard administratif/paiement | Baisse récente des notes
+IUA0197,Traore,Herve,MIAGE,L3,19,88.4,9.03,26,5,0,0,0,1,0.24,6,1,1,0.7966495419648318,79.7,Élevé,Moyenne générale faible | Activité LMS faible | Historique de redoublement
+IUA0157,Yao,Cedric,Finance-Comptabilité,M1,29,59.2,16.29,20,6,4,0,1,0,-3.33,3,0,1,0.7898981880122533,79.0,Élevé,Absentéisme élevé | Devoirs non rendus | Baisse récente des notes
+IUA0063,Konan,Brice,MIAGE,L3,22,80.7,11.75,44,31,1,0,1,1,-1.57,6,0,0,0.7892834706618475,78.9,Élevé,Retard administratif/paiement | Historique de redoublement
+IUA0061,Kone,Ruth,Droit,M2,22,70.8,13.32,4,9,4,0,2,0,-0.77,2,0,1,0.7847130117373101,78.5,Élevé,Absentéisme élevé | Devoirs non rendus
+IUA0020,Kouame,Herve,Marketing,M2,20,76.7,6.58,0,21,0,0,1,1,2.51,2,0,1,0.7819225200329294,78.2,Élevé,Moyenne générale faible | Historique de redoublement
+IUA0029,Kouassi,Nadège,IDD,M1,24,64.8,13.04,16,15,1,0,0,1,0.21,5,0,1,0.7760522038444189,77.6,Élevé,Absentéisme élevé | Historique de redoublement
+IUA0082,Toure,Moussa,Finance-Comptabilité,M2,19,62.5,11.46,21,7,2,0,2,0,-2.94,0,0,1,0.7754100694438204,77.5,Élevé,Absentéisme élevé | Devoirs non rendus | Baisse récente des notes
+IUA0007,Traore,Kevin,Finance-Comptabilité,L3,26,81.9,10.16,29,12,2,0,0,0,1.73,5,0,0,0.7752653153342834,77.5,Élevé,Devoirs non rendus
+IUA0091,Yapi,Mariame,Informatique,M1,26,68.6,8.07,0,17,1,0,2,1,-1.25,6,1,1,0.7743008804721221,77.4,Élevé,Absentéisme élevé | Moyenne générale faible | Historique de redoublement
+IUA0232,Nguessan,Thierry,Droit,L2,24,97.1,13.58,48,3,1,0,1,1,-2.66,8,0,1,0.7728905149869598,77.3,Élevé,Activité LMS faible | Retard administratif/paiement | Historique de redoublement
+IUA0039,Soro,Clarisse,Marketing,M2,21,64.3,13.66,79,2,0,0,0,0,-1.72,7,0,1,0.7615881465146453,76.2,Élevé,Absentéisme élevé | Activité LMS faible | Retard administratif/paiement
+IUA0184,Yao,Aminata,Droit,L3,22,88.3,8.42,37,13,1,0,1,0,0.82,7,0,1,0.7485084798498087,74.9,Élevé,Moyenne générale faible | Retard administratif/paiement
+IUA0204,Diallo,Brice,Droit,M2,22,75.2,6.07,9,17,1,0,1,0,-1.43,5,0,1,0.7403414405394633,74.0,Élevé,Moyenne générale faible
+IUA0047,Ahoua,Fatou,MIAGE,L2,25,68.4,11.29,18,19,1,0,0,1,-1.66,3,0,0,0.7304486173546016,73.0,Élevé,Absentéisme élevé | Historique de redoublement
+IUA0097,Kone,Nicolas,Marketing,L3,28,75.5,9.73,40,8,0,1,2,0,3.62,5,0,1,0.7298969402898408,73.0,Élevé,Moyenne générale faible | Retard administratif/paiement | Incidents disciplinaires
+IUA0105,Yapi,Awa,MIAGE,L2,22,68.2,5.31,30,14,1,0,1,0,2.17,3,0,1,0.7242567820994397,72.4,Élevé,Absentéisme élevé | Moyenne générale faible
+IUA0006,Kouassi,Esther,Informatique,L3,34,67.0,10.56,16,3,2,0,1,0,1.89,2,1,1,0.7138646382511104,71.4,Élevé,Absentéisme élevé | Devoirs non rendus | Activité LMS faible
+IUA0022,Sangare,Clarisse,MIAGE,L3,22,70.9,14.43,25,8,4,0,3,0,-1.87,8,1,1,0.710774535342538,71.1,Élevé,Absentéisme élevé | Devoirs non rendus | Bourse non régularisée
+IUA0058,Ouattara,Ruth,Droit,M2,23,72.7,16.83,22,18,2,0,1,1,-3.67,7,0,1,0.7032905284280382,70.3,Élevé,Absentéisme élevé | Devoirs non rendus | Historique de redoublement
+IUA0010,Soro,Nadège,Marketing,M1,24,66.1,9.76,20,8,1,0,0,0,0.78,2,0,0,0.701405803966982,70.1,Élevé,Absentéisme élevé | Moyenne générale faible
+IUA0208,Koffi,Esther,Informatique,L3,25,100.0,6.39,30,14,1,0,1,0,0.59,0,0,1,0.694024692413319,69.4,Élevé,Moyenne générale faible
+IUA0137,Aka,Nicolas,Marketing,M1,27,67.1,10.08,4,20,1,0,2,1,0.51,9,1,1,0.6928418551835985,69.3,Élevé,Absentéisme élevé | Historique de redoublement | Bourse non régularisée
+IUA0064,Ahoua,Mariam,Marketing,L2,26,84.1,15.11,43,20,0,1,0,1,1.03,3,0,0,0.6746620104183628,67.5,Élevé,Retard administratif/paiement | Historique de redoublement | Incidents disciplinaires
+IUA0002,Soro,Fatou,IDD,M1,25,80.9,6.48,0,8,1,0,0,0,-1.78,6,0,1,0.6716952855254963,67.2,Élevé,Moyenne générale faible
+IUA0155,Aka,Nadège,MIAGE,M1,25,72.4,13.27,8,13,2,0,0,1,-1.83,8,0,1,0.6609420868961794,66.1,Élevé,Absentéisme élevé | Devoirs non rendus | Historique de redoublement
+IUA0095,Koffi,Aminata,IDD,M2,24,59.6,12.54,28,25,1,1,0,0,2.26,4,0,0,0.6550423467498948,65.5,Élevé,Absentéisme élevé | Incidents disciplinaires
+IUA0225,Kone,Brice,IDD,L2,22,67.6,12.48,19,22,1,0,1,1,3.89,1,0,1,0.6530189626555525,65.3,Élevé,Absentéisme élevé | Historique de redoublement
+IUA0177,Nguessan,Cedric,MIAGE,L3,30,94.1,4.57,41,19,0,0,1,0,-2.63,5,0,1,0.6427195536007605,64.3,Moyen,Moyenne générale faible | Retard administratif/paiement | Baisse récente des notes
+IUA0168,Bamba,Fatou,Finance-Comptabilité,M1,27,90.2,8.59,38,15,2,0,3,0,-3.78,8,0,0,0.6393312248140581,63.9,Moyen,Moyenne générale faible | Devoirs non rendus | Retard administratif/paiement
+IUA0108,Kone,Cedric,IDD,M2,25,79.7,6.44,25,13,0,0,2,0,-2.97,0,0,1,0.6319139736989372,63.2,Moyen,Moyenne générale faible | Baisse récente des notes
+IUA0214,Konan,Kevin,Marketing,M1,23,81.7,11.43,44,0,1,0,0,0,-0.08,9,0,1,0.625218237492986,62.5,Moyen,Activité LMS faible | Retard administratif/paiement
+IUA0032,Diallo,Cedric,Droit,M2,19,97.5,7.96,0,11,2,0,1,0,-2.82,6,0,1,0.6133268979225825,61.3,Moyen,Moyenne générale faible | Devoirs non rendus | Baisse récente des notes
+IUA0202,Ahoua,Mariame,MIAGE,L3,22,64.4,10.4,45,10,1,0,2,0,0.39,9,0,0,0.594159321499765,59.4,Moyen,Absentéisme élevé | Retard administratif/paiement
+IUA0094,Yapi,Nicolas,MIAGE,M2,25,62.6,8.92,27,7,1,0,1,0,-0.54,3,0,1,0.5921627109522668,59.2,Moyen,Absentéisme élevé | Moyenne générale faible
+IUA0223,Yao,Herve,Marketing,L2,21,88.8,13.2,44,4,2,0,1,0,1.2,1,0,1,0.5893994243309938,58.9,Moyen,Devoirs non rendus | Activité LMS faible | Retard administratif/paiement
+IUA0069,Yapi,Brice,Finance-Comptabilité,M1,27,81.2,11.55,33,16,3,0,3,0,0.42,2,0,1,0.5764683209767999,57.6,Moyen,Devoirs non rendus | Retard administratif/paiement
+IUA0238,Gnahore,Carine,Droit,M1,28,77.0,10.39,36,10,1,0,2,0,-2.75,3,0,0,0.5726250703528488,57.3,Moyen,Retard administratif/paiement | Baisse récente des notes
+IUA0104,Kouame,Brice,Finance-Comptabilité,M1,25,63.6,14.4,44,8,1,0,0,0,-3.59,1,0,1,0.5670731114723152,56.7,Moyen,Absentéisme élevé | Retard administratif/paiement | Baisse récente des notes
+IUA0219,Traore,Moussa,Informatique,L2,21,43.1,10.64,0,3,1,0,2,0,-2.17,0,0,0,0.5632735049184052,56.3,Moyen,Absentéisme élevé | Activité LMS faible | Baisse récente des notes
+IUA0078,Toure,Awa,Droit,M2,27,74.9,9.59,16,11,2,0,2,0,1.62,6,0,0,0.560949763537683,56.1,Moyen,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0052,Konan,Nadège,Informatique,M2,23,100.0,15.1,4,15,3,0,0,1,0.03,2,0,1,0.5605968207316807,56.1,Moyen,Devoirs non rendus | Historique de redoublement
+IUA0013,Ndiaye,Patrick,MIAGE,L2,26,66.5,9.47,0,18,3,0,0,0,2.39,4,1,1,0.5586628138893921,55.9,Moyen,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0239,Kone,Nicolas,MIAGE,L2,19,90.8,12.58,48,16,2,1,1,0,2.02,1,0,1,0.5577877903780066,55.8,Moyen,Devoirs non rendus | Retard administratif/paiement | Incidents disciplinaires
+IUA0195,Ndiaye,Herve,Finance-Comptabilité,L3,19,100.0,14.32,28,14,1,2,0,0,3.35,4,0,0,0.5520267674576633,55.2,Moyen,Incidents disciplinaires
+IUA0130,Traore,Nicolas,Droit,L2,24,93.2,9.11,39,14,1,0,0,0,-0.98,9,0,0,0.549290477810721,54.9,Moyen,Moyenne générale faible | Retard administratif/paiement
+IUA0227,Soro,Carine,Finance-Comptabilité,L3,21,92.1,13.86,60,6,0,1,1,0,-1.23,7,0,1,0.5363731867111878,53.6,Moyen,Retard administratif/paiement | Incidents disciplinaires
+IUA0161,Gnahore,Yann,Marketing,M1,19,89.6,15.63,18,6,1,1,2,1,1.99,7,0,1,0.5249136717764727,52.5,Moyen,Historique de redoublement | Incidents disciplinaires
+IUA0206,Ouattara,Brice,Finance-Comptabilité,M2,25,68.1,11.32,6,5,2,0,1,0,1.32,0,0,1,0.5187692154546768,51.9,Moyen,Absentéisme élevé | Devoirs non rendus | Activité LMS faible
+IUA0147,Konan,Awa,IDD,L2,24,76.2,9.08,0,1,1,0,0,0,-0.14,4,0,0,0.5138154678075849,51.4,Moyen,Moyenne générale faible | Activité LMS faible
+IUA0148,Kouassi,Mariame,Droit,L2,31,87.4,11.74,12,12,1,0,1,1,0.8,7,0,0,0.5084082118772688,50.8,Moyen,Historique de redoublement
+IUA0133,Kouame,Brice,MIAGE,M2,22,76.7,10.49,9,12,0,1,1,1,3.12,8,1,0,0.49812686679791884,49.8,Moyen,Historique de redoublement | Bourse non régularisée | Incidents disciplinaires
+IUA0139,Kouame,Esther,Informatique,M1,22,89.4,13.15,33,16,1,0,2,1,-2.09,5,0,0,0.49676819659499905,49.7,Moyen,Retard administratif/paiement | Historique de redoublement | Baisse récente des notes
+IUA0154,Nguessan,Nicolas,Droit,L2,23,63.1,8.82,36,20,0,0,1,0,2.19,1,0,1,0.4952559641540894,49.5,Moyen,Absentéisme élevé | Moyenne générale faible | Retard administratif/paiement
+IUA0044,Ndiaye,Nicolas,Droit,L3,28,80.2,19.3,13,12,4,0,0,0,-3.35,10,0,1,0.48889869470515696,48.9,Moyen,Devoirs non rendus | Baisse récente des notes
+IUA0117,Kouassi,Mariam,IDD,L2,24,93.8,8.68,43,22,1,0,1,0,-0.66,7,0,1,0.4876864299132709,48.8,Moyen,Moyenne générale faible | Retard administratif/paiement
+IUA0072,Sangare,Thierry,MIAGE,M1,23,71.1,15.03,48,19,0,1,1,1,1.57,6,0,1,0.48575157169701355,48.6,Moyen,Absentéisme élevé | Retard administratif/paiement | Historique de redoublement
+IUA0203,Nguessan,Brice,IDD,L2,25,80.4,13.95,0,8,4,0,1,0,2.12,7,1,0,0.47590974921294044,47.6,Moyen,Devoirs non rendus | Bourse non régularisée
+IUA0156,Konan,Yasmine,Marketing,M1,19,90.1,10.86,35,0,1,0,1,0,1.56,3,1,1,0.47276776371057017,47.3,Moyen,Activité LMS faible | Retard administratif/paiement | Bourse non régularisée
+IUA0056,Koffi,Mariam,Marketing,M2,25,85.3,14.24,41,17,0,0,0,1,0.61,6,0,0,0.469182065999859,46.9,Moyen,Retard administratif/paiement | Historique de redoublement
+IUA0188,Toure,Aminata,Finance-Comptabilité,M1,29,72.1,7.45,5,16,2,0,4,0,-0.05,4,0,1,0.45720801837465097,45.7,Moyen,Absentéisme élevé | Moyenne générale faible | Devoirs non rendus
+IUA0224,Ahoua,Cedric,Marketing,M2,21,86.5,15.35,25,10,2,0,0,0,-5.05,5,0,1,0.45404814202388843,45.4,Moyen,Devoirs non rendus | Baisse récente des notes
+IUA0192,Ouattara,Carine,Finance-Comptabilité,L2,25,81.7,9.73,14,8,1,0,0,0,-1.95,4,0,0,0.4372603557266143,43.7,Moyen,Moyenne générale faible
+IUA0200,Kouame,Herve,MIAGE,M1,21,77.2,13.95,53,10,0,0,1,1,-1.56,9,0,0,0.434173696283124,43.4,Moyen,Retard administratif/paiement | Historique de redoublement
+IUA0012,Bedi,Brice,Marketing,M1,25,81.6,11.86,25,7,0,1,0,0,0.11,5,0,0,0.43387701601138584,43.4,Moyen,Incidents disciplinaires
+IUA0070,Diallo,Kevin,Finance-Comptabilité,L3,19,58.9,13.55,4,17,1,0,0,0,-3.88,7,0,1,0.431763030455661,43.2,Moyen,Absentéisme élevé | Baisse récente des notes
+IUA0228,Bamba,Nicolas,Informatique,M2,26,67.0,16.21,43,12,2,0,1,0,-3.46,3,0,1,0.4225819356340166,42.3,Moyen,Absentéisme élevé | Devoirs non rendus | Retard administratif/paiement
+IUA0216,Kouassi,Mariame,Droit,L3,28,72.3,9.19,13,5,0,0,2,0,0.36,3,0,0,0.4182672760953316,41.8,Moyen,Absentéisme élevé | Moyenne générale faible | Activité LMS faible
+IUA0040,Soro,Esther,MIAGE,L3,28,56.8,8.6,21,14,0,0,2,0,-1.71,6,0,1,0.4126457288266891,41.3,Moyen,Absentéisme élevé | Moyenne générale faible
+IUA0138,Gnahore,Awa,Informatique,L3,23,92.0,11.17,15,22,2,0,1,0,-2.1,6,0,0,0.40464103597099943,40.5,Moyen,Devoirs non rendus | Baisse récente des notes
+IUA0158,Yapi,Moussa,Finance-Comptabilité,L2,24,86.5,15.72,9,9,3,1,0,0,1.71,7,0,0,0.39403794605992454,39.4,Moyen,Devoirs non rendus | Incidents disciplinaires
+IUA0145,Diallo,Fatou,Marketing,M2,24,80.4,12.65,8,12,2,0,1,0,-1.52,4,0,0,0.39217947235429684,39.2,Moyen,Devoirs non rendus
+IUA0218,Ndiaye,Nadège,MIAGE,L3,23,70.4,12.02,44,13,1,0,2,0,1.45,3,0,1,0.37578934020699767,37.6,Moyen,Absentéisme élevé | Retard administratif/paiement
+IUA0077,Kone,Mariame,MIAGE,M2,19,81.1,11.86,45,21,1,0,0,0,-3.46,4,0,0,0.3725384355218011,37.3,Moyen,Retard administratif/paiement | Baisse récente des notes
+IUA0088,Soro,Clarisse,MIAGE,L3,20,69.5,9.98,13,6,1,0,2,0,-0.33,8,1,0,0.3637233451681722,36.4,Moyen,Absentéisme élevé | Moyenne générale faible | Bourse non régularisée
+IUA0111,Soro,Awa,Finance-Comptabilité,L3,22,64.7,13.56,0,26,2,0,0,0,0.99,3,0,0,0.359897773365969,36.0,Moyen,Absentéisme élevé | Devoirs non rendus
+IUA0196,Bamba,Ruth,Marketing,M1,22,90.4,14.14,41,8,1,0,1,0,-4.72,3,0,0,0.3573593523678711,35.7,Moyen,Retard administratif/paiement | Baisse récente des notes
+IUA0165,Kouassi,Moussa,Finance-Comptabilité,L3,21,69.6,14.69,57,8,1,0,3,0,2.94,3,0,0,0.35580974021380596,35.6,Moyen,Absentéisme élevé | Retard administratif/paiement
+IUA0164,Sangare,Brice,Droit,L3,26,61.6,15.56,23,9,1,0,0,0,-0.08,8,0,1,0.3506735417709642,35.1,Moyen,Absentéisme élevé
+IUA0236,Aka,Aminata,Marketing,L3,24,75.5,14.29,1,9,0,0,1,1,0.71,9,0,0,0.34366406144271167,34.4,Faible,Historique de redoublement
+IUA0076,Bedi,Patrick,Droit,M2,26,43.8,15.59,0,9,1,0,0,0,-2.86,0,0,1,0.3427651094395395,34.3,Faible,Absentéisme élevé | Baisse récente des notes
+IUA0048,Gnahore,Kevin,Informatique,L3,20,74.9,16.46,0,17,1,0,0,1,-0.73,6,0,1,0.33758243662875764,33.8,Faible,Absentéisme élevé | Historique de redoublement
+IUA0093,Yapi,Awa,Droit,M2,24,62.3,9.29,11,8,0,0,3,0,-0.81,0,0,1,0.32745096193980894,32.7,Faible,Absentéisme élevé | Moyenne générale faible
+IUA0103,Ahoua,Ruth,Finance-Comptabilité,L3,24,88.8,9.87,28,10,0,0,1,0,-0.44,3,0,0,0.325340944680612,32.5,Faible,Moyenne générale faible
+IUA0237,Soro,Aminata,Finance-Comptabilité,M2,30,73.1,14.36,30,13,0,2,1,0,-0.62,12,1,0,0.3168263122902425,31.7,Faible,Absentéisme élevé | Bourse non régularisée | Incidents disciplinaires
+IUA0096,Ndiaye,Kevin,Droit,M2,26,68.4,14.35,0,6,1,1,1,0,-0.47,4,0,0,0.31589944115912333,31.6,Faible,Absentéisme élevé | Incidents disciplinaires
+IUA0079,Koffi,Clarisse,Finance-Comptabilité,M1,32,91.3,9.05,31,5,1,0,1,0,1.51,6,1,1,0.31334193444847563,31.3,Faible,Moyenne générale faible | Activité LMS faible | Retard administratif/paiement
+IUA0055,Yao,Yann,MIAGE,L3,24,74.0,17.92,16,5,3,0,0,0,-1.28,4,0,1,0.3108068159434831,31.1,Faible,Absentéisme élevé | Devoirs non rendus | Activité LMS faible
+IUA0101,Diallo,Esther,Droit,L2,19,75.3,10.94,24,16,0,1,2,0,2.27,4,0,0,0.3078075967485937,30.8,Faible,Incidents disciplinaires
+IUA0004,Soro,Kevin,IDD,M1,24,86.9,13.72,15,13,1,1,0,0,0.31,3,0,0,0.3040931442295791,30.4,Faible,Incidents disciplinaires
+IUA0015,Bedi,Esther,IDD,M1,22,87.3,14.58,10,9,3,0,2,0,-1.53,6,0,0,0.29229457945056575,29.2,Faible,Devoirs non rendus
+IUA0098,Kouame,Thierry,IDD,M1,26,63.7,11.84,19,26,1,0,1,0,-2.17,8,0,0,0.2917238287562319,29.2,Faible,Absentéisme élevé | Baisse récente des notes
+IUA0167,Aka,Herve,Marketing,L3,19,80.5,12.01,2,13,0,1,0,0,2.9,8,0,1,0.2912541896347856,29.1,Faible,Incidents disciplinaires
+IUA0126,Gnahore,Yann,Informatique,L2,21,70.0,11.16,18,20,1,0,1,0,-1.67,2,0,0,0.29004128043451255,29.0,Faible,Absentéisme élevé
+IUA0190,Aka,Nadège,IDD,M1,25,94.0,14.12,28,11,1,0,0,1,6.0,10,0,0,0.27762139306628403,27.8,Faible,Historique de redoublement
+IUA0021,Nguessan,Thierry,MIAGE,M2,24,73.4,13.54,32,21,1,1,2,0,-3.12,5,0,1,0.2773339017259722,27.7,Faible,Absentéisme élevé | Retard administratif/paiement | Baisse récente des notes
+IUA0085,Diallo,Esther,IDD,L2,25,79.7,15.54,26,10,0,0,1,1,0.48,1,0,0,0.27520939023484386,27.5,Faible,Historique de redoublement
+IUA0068,Ndiaye,Brice,MIAGE,M2,23,64.2,11.86,31,5,0,1,1,0,3.25,5,0,0,0.27429679034166105,27.4,Faible,Absentéisme élevé | Activité LMS faible | Retard administratif/paiement
+IUA0123,Toure,Carine,MIAGE,L3,26,70.2,12.06,7,7,2,0,4,0,-0.32,0,0,0,0.2726646437340567,27.3,Faible,Absentéisme élevé | Devoirs non rendus
+IUA0182,Gnahore,Moussa,Droit,M1,28,83.0,15.57,31,5,3,0,4,0,-0.27,5,0,1,0.2616519382206338,26.2,Faible,Devoirs non rendus | Activité LMS faible | Retard administratif/paiement
+IUA0003,Yao,Kevin,Finance-Comptabilité,L2,22,89.4,12.7,4,5,1,1,1,0,-0.76,1,1,0,0.2609680918026842,26.1,Faible,Activité LMS faible | Bourse non régularisée | Incidents disciplinaires
+IUA0102,Konan,Nadège,Finance-Comptabilité,M2,20,84.0,13.39,18,11,2,0,2,0,-0.59,0,0,0,0.2604734586661628,26.0,Faible,Devoirs non rendus
+IUA0046,Konan,Nicolas,Finance-Comptabilité,L2,22,98.0,11.0,0,10,1,1,1,0,-1.0,1,1,0,0.25895848156259144,25.9,Faible,Bourse non régularisée | Incidents disciplinaires
+IUA0233,Sangare,Nadège,Droit,M2,23,97.1,13.42,14,8,2,0,0,0,-1.15,6,1,0,0.25644405310808904,25.6,Faible,Devoirs non rendus | Bourse non régularisée
+IUA0173,Yapi,Carine,Informatique,M1,25,80.2,11.36,0,8,2,0,1,0,-0.39,4,0,0,0.25574315941424836,25.6,Faible,Devoirs non rendus
+IUA0230,Kouame,Aminata,IDD,L3,24,90.4,14.34,17,19,2,0,0,0,1.9,6,0,0,0.24828663283058808,24.8,Faible,Devoirs non rendus
+IUA0075,Traore,Yasmine,Finance-Comptabilité,M1,19,71.1,15.95,21,15,2,0,1,0,-3.16,4,0,1,0.248106049825173,24.8,Faible,Absentéisme élevé | Devoirs non rendus | Baisse récente des notes
+IUA0086,Yapi,Carine,Marketing,M1,23,93.0,10.07,24,6,1,0,1,0,4.32,5,0,0,0.2425726800937868,24.3,Faible,Profil stable à surveiller
+IUA0153,Kouame,Aminata,Finance-Comptabilité,M2,25,82.5,13.02,25,9,1,0,1,0,-3.96,5,1,0,0.24064388431474018,24.1,Faible,Baisse récente des notes | Bourse non régularisée
+IUA0057,Kouassi,Fatou,Finance-Comptabilité,M1,20,90.6,11.7,32,12,1,0,1,0,-0.33,5,0,0,0.2170519888110928,21.7,Faible,Retard administratif/paiement
+IUA0034,Bamba,Clarisse,Marketing,M1,27,76.7,12.47,31,16,0,0,0,0,-3.73,9,0,0,0.21355801777025565,21.4,Faible,Retard administratif/paiement | Baisse récente des notes
+IUA0231,Traore,Moussa,Droit,M2,21,67.8,13.4,43,25,0,0,1,0,-2.8,7,0,0,0.21217739313152081,21.2,Faible,Absentéisme élevé | Retard administratif/paiement | Baisse récente des notes
+IUA0185,Konan,Clarisse,Informatique,M1,20,69.6,13.84,23,10,1,0,0,0,-1.13,6,0,0,0.21215718351622284,21.2,Faible,Absentéisme élevé
+IUA0083,Konan,Fatou,IDD,M2,31,86.2,15.48,12,16,1,1,0,0,-2.32,2,0,0,0.2045442978163267,20.5,Faible,Baisse récente des notes | Incidents disciplinaires
+IUA0152,Kouassi,Patrick,Droit,L2,30,78.5,13.61,18,2,1,0,1,0,-1.64,4,0,0,0.20097691372672918,20.1,Faible,Activité LMS faible
+IUA0119,Bamba,Aminata,Informatique,M1,22,84.3,11.45,35,22,1,0,0,0,1.83,6,0,0,0.18541767162165643,18.5,Faible,Retard administratif/paiement
+IUA0116,Ndiaye,Patrick,MIAGE,M2,24,78.3,17.27,16,14,3,1,0,0,2.21,12,0,0,0.1832416666659503,18.3,Faible,Devoirs non rendus | Incidents disciplinaires
+IUA0062,Soro,Moussa,Finance-Comptabilité,M1,21,80.0,12.97,30,15,1,0,0,0,1.98,4,0,0,0.18256001623193374,18.3,Faible,Profil stable à surveiller
+IUA0005,Yapi,Nicolas,Finance-Comptabilité,M1,21,74.3,14.12,39,9,1,0,2,0,-0.81,7,0,0,0.18179084185100386,18.2,Faible,Absentéisme élevé | Retard administratif/paiement
+IUA0193,Sangare,Mariame,MIAGE,L2,25,63.6,8.57,7,10,0,0,1,0,-1.23,5,0,0,0.18164205590091548,18.2,Faible,Absentéisme élevé | Moyenne générale faible
+IUA0071,Diallo,Aminata,Finance-Comptabilité,L3,21,77.4,11.79,0,21,1,0,1,0,1.53,1,0,0,0.1811273598761992,18.1,Faible,Profil stable à surveiller
+IUA0143,Bamba,Yann,MIAGE,L3,21,91.5,11.8,17,10,1,0,1,0,-0.06,0,0,0,0.18076369511655999,18.1,Faible,Profil stable à surveiller
+IUA0129,Ahoua,Thierry,Finance-Comptabilité,L3,24,87.1,12.98,32,12,0,0,1,0,-2.04,3,0,0,0.17703221677447353,17.7,Faible,Retard administratif/paiement | Baisse récente des notes
+IUA0207,Yao,Moussa,Informatique,M2,24,88.2,16.78,60,21,2,0,2,0,-2.66,4,1,0,0.17369960213519767,17.4,Faible,Devoirs non rendus | Retard administratif/paiement | Baisse récente des notes
+IUA0140,Aka,Carine,Marketing,M2,23,71.4,11.87,15,12,0,0,1,0,0.94,0,0,0,0.16946418826293308,16.9,Faible,Absentéisme élevé
+IUA0215,Kone,Yann,IDD,L2,28,72.3,12.03,10,23,0,1,1,0,1.99,0,0,0,0.16892279337456045,16.9,Faible,Absentéisme élevé | Incidents disciplinaires
+IUA0194,Kone,Patrick,Informatique,L2,21,94.2,12.67,23,4,1,0,0,0,-0.58,2,0,0,0.164669361946266,16.5,Faible,Activité LMS faible
+IUA0120,Kouassi,Nadège,Informatique,L3,26,82.9,11.05,32,23,0,0,1,0,0.16,4,0,0,0.16307165863966902,16.3,Faible,Retard administratif/paiement
+IUA0073,Kouassi,Yann,Droit,M2,30,69.7,19.3,22,8,1,1,0,0,-1.46,4,0,0,0.16268930444609095,16.3,Faible,Absentéisme élevé | Incidents disciplinaires
+IUA0211,Kouame,Cedric,IDD,L3,21,85.3,12.29,5,17,1,0,3,0,-1.03,2,0,1,0.1590175545174865,15.9,Faible,Profil stable à surveiller
+IUA0037,Kone,Nicolas,Droit,M2,22,75.1,10.83,4,9,0,0,1,0,-1.31,5,0,0,0.1560150342020944,15.6,Faible,Profil stable à surveiller
+IUA0159,Sangare,Clarisse,MIAGE,M2,19,69.2,7.93,0,6,0,0,1,0,1.07,6,0,0,0.15192284654043856,15.2,Faible,Absentéisme élevé | Moyenne générale faible
+IUA0199,Kone,Yann,Finance-Comptabilité,M2,25,81.6,12.53,47,16,0,0,0,0,1.42,4,0,0,0.15191305877135108,15.2,Faible,Retard administratif/paiement
+IUA0132,Sangare,Ruth,Informatique,L3,19,92.6,11.33,2,19,1,0,2,0,-3.0,3,0,0,0.1480116168393915,14.8,Faible,Baisse récente des notes
+IUA0229,Yapi,Mariam,Finance-Comptabilité,L3,23,81.3,15.11,20,8,1,0,1,0,1.83,2,0,0,0.13078063877451573,13.1,Faible,Profil stable à surveiller
+IUA0049,Nguessan,Brice,Finance-Comptabilité,M1,29,83.8,9.55,16,12,0,0,1,0,-1.55,6,0,0,0.1303079103473583,13.0,Faible,Moyenne générale faible
+IUA0186,Kone,Fatou,MIAGE,M1,26,74.5,12.06,32,8,0,1,4,0,-0.12,1,0,0,0.1232940547926948,12.3,Faible,Absentéisme élevé | Retard administratif/paiement | Incidents disciplinaires
+IUA0060,Kouame,Herve,MIAGE,L2,23,80.8,16.61,0,22,2,0,1,1,-0.87,8,0,0,0.12142194324722691,12.1,Faible,Devoirs non rendus | Historique de redoublement
+IUA0146,Konan,Yasmine,Informatique,M1,23,85.5,10.41,40,10,0,0,1,0,2.4,7,0,0,0.12100919028680754,12.1,Faible,Retard administratif/paiement
+IUA0089,Bedi,Mariam,Informatique,L2,29,83.0,9.61,16,15,0,0,0,0,-0.23,4,0,0,0.11968066953969676,12.0,Faible,Moyenne générale faible
+IUA0172,Nguessan,Yasmine,Finance-Comptabilité,L3,26,86.2,11.15,41,26,0,0,3,0,1.43,1,0,0,0.1191747305591448,11.9,Faible,Retard administratif/paiement
+IUA0189,Nguessan,Ruth,Informatique,L3,25,76.1,11.8,0,23,1,0,1,0,1.97,3,0,0,0.11728886880860373,11.7,Faible,Profil stable à surveiller
+IUA0183,Konan,Herve,Informatique,L2,29,75.4,9.17,3,10,0,0,2,0,-2.13,2,0,0,0.11515258473253473,11.5,Faible,Moyenne générale faible | Baisse récente des notes
+IUA0084,Konan,Awa,Finance-Comptabilité,M2,28,87.3,10.35,0,11,1,0,1,0,-0.75,9,0,1,0.11227984390570056,11.2,Faible,Profil stable à surveiller
+IUA0176,Ouattara,Kevin,MIAGE,M1,26,89.0,9.46,19,7,0,0,1,0,-3.17,4,0,0,0.11183698040609294,11.2,Faible,Moyenne générale faible | Baisse récente des notes
+IUA0030,Diallo,Thierry,Finance-Comptabilité,M1,19,79.4,14.92,33,5,1,0,1,0,2.19,5,0,0,0.11076396399181375,11.1,Faible,Activité LMS faible | Retard administratif/paiement
+IUA0169,Soro,Nicolas,IDD,L3,19,84.2,13.57,16,19,0,0,1,0,-1.13,2,0,0,0.11072204567981252,11.1,Faible,Profil stable à surveiller
+IUA0009,Aka,Herve,MIAGE,M2,24,100.0,10.82,24,10,1,0,1,0,-2.97,9,0,0,0.10730591094689636,10.7,Faible,Baisse récente des notes
+IUA0066,Ouattara,Fatou,MIAGE,M1,28,92.5,7.31,21,16,0,0,1,0,2.23,0,0,0,0.09433214071643313,9.4,Faible,Moyenne générale faible
+IUA0221,Ndiaye,Yann,Marketing,M2,22,92.2,15.62,2,20,0,0,1,1,-2.91,7,0,0,0.09261486761372983,9.3,Faible,Historique de redoublement | Baisse récente des notes
+IUA0178,Bamba,Patrick,Finance-Comptabilité,M2,21,66.1,15.78,36,10,0,0,1,0,-0.5,2,0,0,0.09061288650916657,9.1,Faible,Absentéisme élevé | Retard administratif/paiement
+IUA0210,Sangare,Fatou,Marketing,M1,27,82.9,11.59,25,23,0,0,1,0,-0.27,6,0,0,0.08753811861626044,8.8,Faible,Profil stable à surveiller
+IUA0174,Diallo,Patrick,IDD,M1,20,84.8,13.94,10,7,1,0,1,0,0.66,6,0,0,0.08297676758800522,8.3,Faible,Profil stable à surveiller
+IUA0170,Gnahore,Yann,Finance-Comptabilité,M1,19,72.7,18.07,7,12,2,0,0,0,-0.59,6,0,0,0.07029739204525809,7.0,Faible,Absentéisme élevé | Devoirs non rendus
+IUA0171,Ndiaye,Aminata,Marketing,L2,21,67.6,17.09,11,21,0,2,3,0,1.79,7,0,1,0.06833869535136966,6.8,Faible,Absentéisme élevé | Incidents disciplinaires
+IUA0050,Yapi,Kevin,Informatique,M2,23,86.5,12.86,10,17,1,0,1,0,0.32,1,0,0,0.06730152181260876,6.7,Faible,Profil stable à surveiller
+IUA0080,Soro,Clarisse,IDD,M2,30,80.4,15.3,42,23,0,0,0,0,0.27,2,1,0,0.061091016720826646,6.1,Faible,Retard administratif/paiement | Bourse non régularisée
+IUA0033,Koffi,Patrick,Marketing,M1,26,72.6,11.34,0,8,0,0,1,0,3.92,5,0,0,0.06064874448194032,6.1,Faible,Absentéisme élevé
+IUA0043,Bedi,Yann,Informatique,M1,25,82.0,13.74,6,12,1,0,2,0,-2.55,0,0,0,0.06029102560570961,6.0,Faible,Baisse récente des notes
+IUA0142,Sangare,Esther,MIAGE,L3,24,72.1,14.3,0,15,1,0,1,0,0.71,2,0,1,0.06024769486302176,6.0,Faible,Absentéisme élevé
+IUA0099,Diallo,Yasmine,IDD,L2,22,72.8,12.68,2,12,0,0,1,0,1.54,0,0,0,0.05990806892890402,6.0,Faible,Absentéisme élevé
+IUA0240,Koffi,Nadège,Marketing,L3,24,97.1,13.96,0,11,0,0,0,0,-2.17,4,0,0,0.05866326215492343,5.9,Faible,Baisse récente des notes
+IUA0160,Diallo,Mariame,Informatique,M1,22,83.5,15.38,12,10,2,0,1,0,2.73,6,0,0,0.05560315458089311,5.6,Faible,Devoirs non rendus
+IUA0163,Yao,Herve,Marketing,M2,24,93.8,17.55,18,10,2,0,1,0,0.19,7,0,0,0.05488111360177584,5.5,Faible,Devoirs non rendus
+IUA0019,Konan,Nicolas,Finance-Comptabilité,M2,20,89.0,19.3,40,2,1,0,0,0,-1.47,4,0,0,0.05454194619593712,5.5,Faible,Activité LMS faible | Retard administratif/paiement
+IUA0226,Traore,Yann,Finance-Comptabilité,M1,29,80.9,14.08,21,19,1,0,0,0,2.15,8,0,1,0.051948703878895976,5.2,Faible,Profil stable à surveiller
+IUA0017,Ndiaye,Esther,Finance-Comptabilité,L2,25,72.3,15.18,19,5,1,0,0,0,4.86,10,0,0,0.05074841416286399,5.1,Faible,Absentéisme élevé | Activité LMS faible
+IUA0118,Yao,Yann,IDD,L3,22,66.9,16.81,10,18,1,0,2,0,2.95,8,0,0,0.04475696028944797,4.5,Faible,Absentéisme élevé
+IUA0035,Toure,Awa,Informatique,L2,21,100.0,15.27,15,11,1,0,0,0,-2.73,3,0,0,0.040772206913703736,4.1,Faible,Baisse récente des notes
+IUA0180,Konan,Carine,MIAGE,L2,22,74.7,14.72,28,10,0,0,0,0,-1.05,9,1,0,0.031508313587351185,3.2,Faible,Absentéisme élevé | Bourse non régularisée
+IUA0053,Koffi,Nicolas,MIAGE,M1,24,89.8,18.8,40,0,1,0,1,0,-3.22,3,0,1,0.028268068119240854,2.8,Faible,Activité LMS faible | Retard administratif/paiement | Baisse récente des notes
+IUA0018,Soro,Nicolas,Informatique,L3,24,83.3,15.05,4,9,0,0,3,0,-4.07,3,0,0,0.025746197121691936,2.6,Faible,Baisse récente des notes
+IUA0144,Kouame,Herve,IDD,M1,24,80.3,15.03,14,14,0,0,1,0,-0.63,6,0,0,0.025500572069098726,2.6,Faible,Profil stable à surveiller
+IUA0038,Yao,Fatou,MIAGE,M2,22,87.1,14.11,0,8,1,0,0,0,1.25,5,0,0,0.024315957419954726,2.4,Faible,Profil stable à surveiller
+IUA0114,Ouattara,Fatou,Informatique,M2,19,88.6,13.14,14,35,0,0,1,0,-4.43,5,0,0,0.023884243908402304,2.4,Faible,Baisse récente des notes
+IUA0054,Traore,Ruth,MIAGE,M1,21,66.6,19.1,28,17,1,0,0,0,-0.41,3,0,0,0.02382256044459639,2.4,Faible,Absentéisme élevé
+IUA0151,Koffi,Esther,MIAGE,M1,25,95.0,12.47,9,7,1,0,1,0,3.07,5,0,0,0.022249723235333578,2.2,Faible,Profil stable à surveiller
+IUA0065,Toure,Esther,MIAGE,L3,21,83.0,13.04,13,14,0,0,2,0,2.89,5,0,0,0.02010155541665508,2.0,Faible,Profil stable à surveiller
+IUA0149,Koffi,Brice,MIAGE,L2,25,79.2,16.6,0,1,0,0,3,1,1.07,7,0,1,0.01723240277093849,1.7,Faible,Activité LMS faible | Historique de redoublement
+IUA0031,Sangare,Awa,MIAGE,L3,24,85.7,16.04,0,18,0,0,0,0,-3.0,0,1,0,0.014908998741333482,1.5,Faible,Baisse récente des notes | Bourse non régularisée
+IUA0045,Soro,Nicolas,MIAGE,L2,23,87.4,19.3,29,10,1,0,0,0,-0.69,7,0,0,0.009564999092641009,1.0,Faible,Profil stable à surveiller
+IUA0124,Sangare,Mariame,Finance-Comptabilité,M2,26,80.8,18.65,0,19,1,0,0,0,3.45,11,1,0,0.0036043004940414063,0.4,Faible,Bourse non régularisée
+IUA0027,Yapi,Mariame,Finance-Comptabilité,M2,28,89.5,18.38,1,17,0,0,2,0,0.0,2,0,0,0.001588037232354304,0.2,Faible,Profil stable à surveiller
